@@ -1,0 +1,4 @@
+node_modules/
+bookstore-app/node_modules/
+.env
+*.log
