@@ -15,11 +15,5 @@ module.exports = (sequelize, Sequelize) => {
     }
   });
 
-  Genre.belongsTo(Genre, {
-    as: "baseGenre",
-    foreignKey: "baseGenreId",
-    onDelete: "CASCADE"
-  });
-
   return Genre;
 };
